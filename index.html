@@ -98,10 +98,14 @@
     <button class="btn-copy" id="copy" type="button">Copy</button>
 
     <h2>What the app can access</h2>
+    <p style="font-size:12px;color:var(--muted)">The whole list, exactly as the installed file declares it:</p>
     <ul>
-      <li><b>Internet</b> and <b>network state</b>: to show the store and to know when you are offline.</li>
-      <li>Nothing else. No files, no contacts, no camera, no location, no notifications.</li>
+      <li><b>Internet</b>: to load the store.</li>
+      <li><b>Network and Wi-Fi state</b>: to tell a slow connection from no connection, so the offline screen appears only when it should.</li>
+      <li><b>Vibrate</b>: it ships with the app framework. The app itself does not buzz.</li>
     </ul>
+    <p style="font-size:12px;color:var(--muted)">Nothing else: no files, no storage, no contacts, no camera, no location, no notifications, no access to other apps.</p>
+    <p style="font-size:12px;color:var(--muted)">In Android's own names, the complete list: <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>ACCESS_WIFI_STATE</code>, <code>VIBRATE</code>.</p>
 
     <details>
       <summary>Technical details</summary>
